@@ -1,0 +1,9 @@
+venv/
+data/
+own_data/
+ids_model.joblib
+alerts.jsonl
+stats.json
+model_comparison.csv
+__pycache__/
+*.pyc

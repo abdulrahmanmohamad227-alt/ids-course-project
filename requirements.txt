@@ -1,0 +1,11 @@
+scapy
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+matplotlib
+seaborn
+joblib
+streamlit>=1.37
